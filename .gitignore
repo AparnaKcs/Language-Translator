@@ -1,0 +1,6 @@
+venv/
+best_model/
+*.pt
+*.pth
+*.dll
+__pycache__/
